@@ -1,6 +1,0 @@
-Package {
-    name: "bloodvid"
-    version: "0.1.0"
-    entry: "bloodvid.main"
-    caps: [.Env, .Stdio, .Fs]
-}

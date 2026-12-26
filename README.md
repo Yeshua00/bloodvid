@@ -1,3 +1,5 @@
+![bloodvid — lossless video, written in Blood](docs/header.webp)
+
 # bloodvid
 
 **lossless video compression, written in [Blood](https://blood-lang.org).**
